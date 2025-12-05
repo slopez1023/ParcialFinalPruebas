@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de Citas Medicas</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Sistema de Reserva de Citas Medicas</h1>
+        
+        <div class="section">
+            <h2>Registro de Paciente</h2>
+            <form id="form-paciente">
+                <div class="form-group">
+                    <label for="nombre">Nombre completo:</label>
+                    <input type="text" id="nombre" name="nombre" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="telefono">Telefono (10 digitos):</label>
+                    <input type="text" id="telefono" name="telefono" required maxlength="10">
+                </div>
+                <button type="submit" class="btn">Registrar Paciente</button>
+            </form>
+            <div id="mensaje-paciente" class="mensaje"></div>
+        </div>
+
+        <div class="section">
+            <h2>Agendar Cita</h2>
+            <form id="form-cita">
+                <div class="form-group">
+                    <label for="paciente-select">Paciente:</label>
+                    <select id="paciente-select" name="pacienteId" required>
+                        <option value="">Seleccione un paciente</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="doctor-select">Doctor:</label>
+                    <select id="doctor-select" name="doctorId" required>
+                        <option value="">Seleccione un doctor</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="fecha">Fecha:</label>
+                    <input type="date" id="fecha" name="fecha" required>
+                </div>
+                <div class="form-group">
+                    <label for="hora">Hora:</label>
+                    <input type="time" id="hora" name="hora" required>
+                </div>
+                <button type="submit" class="btn">Agendar Cita</button>
+            </form>
+            <div id="mensaje-cita" class="mensaje"></div>
+        </div>
+
+        <div class="section">
+            <h2>Citas Agendadas</h2>
+            <button id="btn-actualizar" class="btn btn-secondary">Actualizar Lista</button>
+            <div id="lista-citas"></div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

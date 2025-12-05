@@ -1,0 +1,166 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #e9ecef;
+    min-height: 100vh;
+    padding: 40px 20px;
+}
+
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+    background-color: white;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 8px 32px rgba(0,0,0,0.15);
+}
+
+h1 {
+    color: #2c3e50;
+    text-align: center;
+    margin-bottom: 40px;
+    font-size: 2em;
+    font-weight: 600;
+}
+
+h2 {
+    color: #34495e;
+    margin-bottom: 20px;
+    font-size: 1.4em;
+    font-weight: 600;
+    border-left: 4px solid #2c5282;
+    padding-left: 15px;
+}
+
+.section {
+    margin-bottom: 45px;
+    padding-bottom: 35px;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+.section:last-child {
+    border-bottom: none;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+    color: #495057;
+    font-weight: 500;
+    font-size: 14px;
+}
+
+input, select {
+    width: 100%;
+    padding: 12px 15px;
+    border: 2px solid #ced4da;
+    border-radius: 6px;
+    font-size: 15px;
+    background-color: white;
+}
+
+input:focus, select:focus {
+    outline: none;
+    border-color: #2c5282;
+    background-color: white;
+}
+
+.btn {
+    background-color: #2c5282;
+    color: white;
+    padding: 13px 30px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: 500;
+    margin-top: 10px;
+}
+
+.btn:hover {
+    background-color: #1e3a5f;
+}
+
+.btn-secondary {
+    background-color: #4a5568;
+}
+
+.btn-secondary:hover {
+    background-color: #2d3748;
+}
+
+.mensaje {
+    margin-top: 20px;
+    padding: 14px 18px;
+    border-radius: 6px;
+    display: none;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.mensaje.exito {
+    background-color: #d1f2eb;
+    color: #0c5c4c;
+    border-left: 4px solid #28a745;
+    display: block;
+}
+
+.mensaje.error {
+    background-color: #f8d7da;
+    color: #721c24;
+    border-left: 4px solid #dc3545;
+    display: block;
+}
+
+.cita-item {
+    background-color: #f8f9fa;
+    padding: 20px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    border-left: 5px solid #2c5282;
+}
+
+.cita-item p {
+    margin: 8px 0;
+    color: #495057;
+    font-size: 15px;
+}
+
+.cita-item p strong {
+    color: #2c3e50;
+}
+
+.cita-item button {
+    background-color: #c53030;
+    color: white;
+    padding: 10px 18px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-top: 12px;
+    font-weight: 500;
+}
+
+.cita-item button:hover {
+    background-color: #9b2c2c;
+}
+
+#lista-citas {
+    margin-top: 25px;
+}
+
+.sin-citas {
+    text-align: center;
+    color: #95a5a6;
+    padding: 30px;
+    font-size: 15px;
+}

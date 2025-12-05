@@ -1,0 +1,39 @@
+name: Pruebas E2E_Reserva-Citas
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+    - uses: actions/checkout@v3
+    
+    - name: Setup Node.js
+      uses: actions/setup-node@v3
+      with:
+        node-version: '18'
+    
+    - name: Instalar dependencias
+      run: npm install
+    
+    - name: Instalar navegadores de Playwright
+      run: npx playwright install --with-deps
+    
+    - name: Ejecutar pruebas E2E
+      run: npm test
+    
+    - name: Resultado exitoso
+      if: success()
+      run: echo "OK"
+    
+    - name: Subir reporte de pruebas
+      if: always()
+      uses: actions/upload-artifact@v3
+      with:
+        name: playwright-report
+        path: playwright-report/
+        retention-days: 30
